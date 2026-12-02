@@ -45,7 +45,7 @@ th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-al
 .gal{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;position:relative}
 figure img{width:100%;cursor:zoom-in}figcaption{padding:10px 12px;font-size:14.5px;color:var(--sub)}
-.ai{position:absolute;top:8px;left:8px;background:rgba(11,42,91,.85);color:#fff;font-size:12px;font-weight:700;padding:2px 8px;border-radius:6px}
+.ai{position:static;display:inline-block;margin:8px 10px;background:rgba(11,42,91,.85);color:#fff;font-size:12px;font-weight:700;padding:2px 8px;border-radius:6px}
 .spec{font-size:14.5px;margin-top:8px}.spec b{color:var(--ink)}
 .btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-weight:800;padding:11px 18px;border-radius:12px;margin:4px 6px 4px 0}
 .btn.line{background:#fff;color:var(--blue);border:1.5px solid var(--blue)}
