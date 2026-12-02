@@ -1,2 +1,9 @@
-# ai-edutech-guide-web
-RAG 기반 Gemini Notebook·Canva·EduFit·Aside로 만들고 GitHub+Vercel 연동으로 배포하는 정책·교육활동 웹자료 (초·중·고)
+# AI·에듀테크 가이드 정책·교육활동 웹자료 (초·중·고)
+
+RAG 기반 Gemini Notebook·Canva·EduFit·Aside로 만들고 GitHub+Vercel 연동으로 배포하는 정책·교육활동 웹자료
+
+- 근거: 서울특별시교육청 「AI·에듀테크 공교육 도입 및 활용 가이드라인 v1.0」 (쪽수는 원본 PDF 기준)
+- 제작: 박찬규 (서울문백초등학교)
+- 구성: 작업흐름 · 사용도구 · 결과물 · 초/중/고(학생·교사·학부모) · 배포·실물 · 지침 반영 · 프롬프트
+- 배포: GitHub + Vercel (정적 HTML)
+- AI 생성 이미지·영상은 교사가 원문과 대조해 검토했습니다. 개인정보를 수집하지 않습니다.
