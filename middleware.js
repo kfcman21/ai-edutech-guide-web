@@ -10,7 +10,7 @@ async function hash(s){return new Uint8Array(await crypto.subtle.digest('SHA-256
 export const config={matcher:'/:path*'};
 export default async function middleware(req){
  const url=new URL(req.url), path=url.pathname;
- if((path==='/'||path==='/index.html')&&['GET','HEAD'].includes(req.method))return next();
+ if((['/', '/index.html', '/meta.html', '/meta-viewer.js', '/campus.glb'].includes(path))&&['GET','HEAD'].includes(req.method))return next();
  const pw=process.env.TRAINING_PASSWORD;
  if(!pw)return fail('자료실을 준비 중입니다.'+back,503);
  const now=Math.floor(Date.now()/1000);
