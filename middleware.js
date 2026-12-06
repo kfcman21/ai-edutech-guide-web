@@ -12,7 +12,7 @@ export default async function middleware(req){
  const url=new URL(req.url), path=url.pathname;
  if(['GET','HEAD'].includes(req.method)){
   if(path==='/'||path==='/index.html'){const home=new URL(req.url);home.pathname='/guide.html';return rewrite(home)}
-  if(['/guide.html','/meta.html','/meta-viewer.js','/campus.glb'].includes(path)||/^\/(showcase|guideline)\/[a-z0-9-]+\.webp$/.test(path))return next();
+  if(['/guide.html','/meta.html','/meta-viewer.js','/campus.glb'].includes(path)||(/^\/(showcase|guideline)\/[a-z0-9-]+\.webp$/.test(path)||/^\/signage\/[a-z0-9-]+\.(gif|png)$/.test(path)))return next();
  }
  const pw=process.env.TRAINING_PASSWORD;
  if(!pw)return fail('자료실을 준비 중입니다.'+back,503);
