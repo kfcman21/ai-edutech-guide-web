@@ -3,7 +3,7 @@ const enc=new TextEncoder();
 const cookie='__Host-training';
 const noStore={'Cache-Control':'private, no-store','X-Robots-Tag':'noindex','Referrer-Policy':'no-referrer'};
 const fail=(text,status)=>new Response(text,{status,headers:{...noStore,'Content-Type':'text/html; charset=utf-8'}});
-const back='<p><a href="/guide.html#entry">연수 소개로 돌아가기</a></p>';
+const back='<p><a href="/index.html#entry">연수 소개로 돌아가기</a></p>';
 async function key(p){return crypto.subtle.importKey('raw',enc.encode(p),{name:'HMAC',hash:'SHA-256'},false,['sign','verify'])}
 const message=e=>enc.encode('training:v1:'+e);
 async function hash(s){return new Uint8Array(await crypto.subtle.digest('SHA-256',enc.encode(s)))}
@@ -11,7 +11,7 @@ export const config={matcher:'/:path*'};
 export default async function middleware(req){
  const url=new URL(req.url), path=url.pathname;
  if(['GET','HEAD'].includes(req.method)){
-  if(path==='/'||path==='/index.html'){const home=new URL(req.url);home.pathname='/meta.html';return rewrite(home)}
+  if(path==='/'||path==='/index.html'){const home=new URL(req.url);home.pathname='/guide.html';return rewrite(home)}
   if(['/guide.html','/meta.html','/meta-viewer.js','/campus.glb'].includes(path)||/^\/showcase\/[a-z0-9-]+\.webp$/.test(path))return next();
  }
  const pw=process.env.TRAINING_PASSWORD;
